@@ -3,7 +3,7 @@
 
 package:
   name: r-lmeinfo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9eea12e3d859a91bcfcf3a0d386321e2678e1ecf37b1fca016b482d5472ed506
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
